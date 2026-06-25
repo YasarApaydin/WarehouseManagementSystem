@@ -1,0 +1,14 @@
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\bin\Debug\net9.0\Entity.deps.json
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\bin\Debug\net9.0\Entity.runtimeconfig.json
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\bin\Debug\net9.0\Entity.dll
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\bin\Debug\net9.0\Entity.pdb
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.csproj.AssemblyReference.cache
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.AssemblyInfoInputs.cache
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.AssemblyInfo.cs
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.csproj.CoreCompileInputs.cache
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.dll
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\refint\Entity.dll
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.pdb
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\Entity.genruntimeconfig.cache
+C:\Users\Casper\source\repos\AkilliDepoYonetimi\Entity\obj\Debug\net9.0\ref\Entity.dll
